@@ -10,7 +10,7 @@ ShadowForge é uma camada corporativa de proteção identitária estruturada par
 - Painel operacional dedicado:  
 ```
 
-ShadowForgeWebstack.rf.gd/painel/
+dash.ShadowForgeWebstack.qzz.io/
 
 ```
 - Compliance com padrões de segurança, segregação de tokens e isolamento de identidade.  
